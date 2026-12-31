@@ -1,372 +1,48 @@
-<div align="center">
-
-<a name="start"></a>
-<!-- 1. START SCREEN -->
-<img src="assets/hero-boot.svg" width="100%" alt="System Booting... Player Detected: Rishi Chaturvedi" />
-
-<br><br>
-
-<a href="https://rishichaturvedi2024-dotcom.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/%E2%96%B6_PRESS_START_To_Enter_Portfolio-18181B?style=for-the-badge&logoColor=58a6ff" height="40"/>
-</a>
-
-<br><br>
-
-<!-- 2. NAVIGATION HUD -->
-```
-╔═════════════════════════════════════════════════════════════════════════════╗
-║   [ #PLAYER ]   [ #SKILLS ]   [ #QUESTS ]   [ #BOSSES ]   [ #STATS ]        ║
-╚═════════════════════════════════════════════════════════════════════════════╝
-```
-<a href="#player"><code>[PLAYER]</code></a> &nbsp;|&nbsp; 
-<a href="#skills"><code>[SKILLS]</code></a> &nbsp;|&nbsp; 
-<a href="#quests"><code>[QUESTS]</code></a> &nbsp;|&nbsp; 
-<a href="#bosses"><code>[BOSSES]</code></a> &nbsp;|&nbsp; 
-<a href="#stats"><code>[STATS]</code></a> 
-
-<img src="assets/divider.svg" width="100%" />
-
-</div>
-
-<a name="player"></a>
-### 🎮 PLAYER ENTITY
-
-<details open>
-<summary><b>[ CLICK TO EXPAND PLAYER PROFILE ]</b></summary>
-<br>
-
-```text
-╔════════════════════════════════════════════════════════════════════╗
-║ RISHI CHATURVEDI                                            [ LVL 20 ] ║
-╠════════════════════════════════════════════════════════════════════╣
-║ CLASS      ║ Computer Science Engineer (IoT)                       ║
-║ GUILD      ║ Vellore Institute of Technology                       ║
-║ RANK       ║ 9.19 / 10 CGPA (Class of 2028)                        ║
-║ SPECIALTY  ║ ML • AI • Full Stack                                  ║
-║ STATUS     ║ ONLINE ●                                              ║
-║ MISSION    ║ Build → Break → Learn → Ship                          ║
-║ XP         ║ ████████████████░░░░░                                 ║
-╚════════════════════════════════════════════════════════════════════╝
-```
-
-> **Lore:** A Computer Science undergraduate exploring the intersection of machine learning, scalable data systems, and agentic AI. Currently seeking an internship to test skills in a high-stakes environment.
-
-</details>
-
-<br>
-
-<a name="skills"></a>
-### 📈 CHARACTER STATS
-
-```text
-╔════════════════════════════════════════════╗
-║ ATTRIBUTES                                 ║
-╠════════════════════════════════════════════╣
-║ Python       █████████████████░░           ║
-║ C++          ████████████████░░            ║
-║ Machine L.   ███████████████░░░            ║
-║ AI Systems   ██████████████░░░░            ║
-║ Full Stack   █████████████░░░░░            ║
-║ DSA          ████████████░░░░░             ║
-╚════════════════════════════════════════════╝
-```
-*(Aesthetic representation of current focus areas)*
-
-<br>
-
-### 🌳 SKILL TREE
-
-<details>
-<summary><b>▼ [ AI / ML BRANCH ]</b></summary>
-<br>
-
-`Scikit-learn` `PyTorch` `LangChain` `LangGraph` `CrewAI` `AutoGen` `RAG` `Ollama` `FAISS`
-> *Unlocked: Predictive Analytics, Agentic Workflows, Neural Networks*
-
-</details>
-
-<details>
-<summary><b>▼ [ WEB & DATA BRANCH ]</b></summary>
-<br>
-
-`Flask` `React` `REST APIs` `Pandas` `NumPy` `Matplotlib` `MySQL` `MongoDB`
-> *Unlocked: Full-Stack Architectures, Data Visualization, Statistical Analysis*
-
-</details>
-
-<details>
-<summary><b>▼ [ CORE CS BRANCH ]</b></summary>
-<br>
-
-`Python` `C++` `Java` `JavaScript` `TypeScript` `DSA` `OOP` `OS` `DBMS`
-> *Unlocked: Algorithmic Problem Solving, Memory Management, System Design*
-
-</details>
-
-<br>
-
-### 🎒 INVENTORY
-
-```text
-┌───────────────────────────────────────────────┐
-│ ⚔ WEAPONS (Languages)                         │
-│ C++ • Python • Java • JavaScript • TypeScript │
-│                                               │
-│ 🧠 ARTIFACTS (Frameworks & Libraries)         │
-│ PyTorch • Scikit-learn • LangChain • RAG      │
-│                                               │
-│ 🛠 TOOLS (Environment)                        │
-│ Git • Docker • Linux • VS Code • Postman      │
-│                                               │
-│ 🗄 STORAGE (Databases)                        │
-│ MySQL • MongoDB                               │
-└───────────────────────────────────────────────┘
-```
-
-<div align="center"><img src="assets/divider.svg" width="100%" /></div>
-
-<a name="quests"></a>
-### 📋 QUEST BOARD
-
-<details>
-<summary><b>🟢 MAIN QUESTS</b></summary>
-
-- [x] Gain core software engineering fundamentals
-- [x] Build full-stack machine learning applications
-- [ ] Master Data Structures & Algorithms
-- [ ] Understand large-scale systems deeply
-
-</details>
-
-<details>
-<summary><b>🟡 SIDE QUESTS</b></summary>
-
-- [x] Explore Agentic AI workflows
-- [ ] Contribute to major Open Source projects
-- [ ] Participate in global hackathons
-
-</details>
-
-<details open>
-<summary><b>🔴 BOSS QUEST</b></summary>
-
-- [ ] **Secure a strong SDE / ML / Data Science internship for 2027**
-
-</details>
-
-<br>
-
-### 🏆 ACHIEVEMENT DATABASE
-
-<details>
-<summary><b>[✓] IBM AGENTIC AI CERTIFIED</b></summary>
-> Certified in building intelligent agentic workflows using LangChain, LangGraph, CrewAI, AutoGen, and RAG.
-</details>
-
-<details>
-<summary><b>[✓] INDUSTRY EXPERIENCE: ADFACTORS LLP</b></summary>
-> Advertising Strategy & Analytics Intern (June 2026). Handled campaign datasets, influencer performance metrics, predictive analytics, and ML-driven audience segmentation.
-</details>
-
-<div align="center"><img src="assets/divider.svg" width="100%" /></div>
-
-<a name="bosses"></a>
-### ⚔ BOSS BATTLES (PROJECTS)
-
-<details>
-<summary><b>⚔ BOSS #01 — STUDENT PERFORMANCE ML APP</b></summary>
-<br>
-
-```text
-╔════════════════════════════════════════════════════════╗
-║ 🤖 ENCOUNTER: STUDENT PERFORMANCE PREDICTOR          ║
-╠════════════════════════════════════════════════════════╣
-║ TYPE   : MACHINE LEARNING                              ║
-║ THREAT : PREDICTIVE ANALYTICS                          ║
-║                                                        ║
-║ ABILITIES                                              ║
-║ → Linear Regression & Random Forest                    ║
-║ → Feature Engineering                                  ║
-║ → REST API Integration                                 ║
-║                                                        ║
-║ LOADOUT                                                ║
-║ Python • Flask • React • Scikit-learn • Pandas         ║
-╚════════════════════════════════════════════════════════╝
-```
-<a href="https://github.com/rishichaturvedi2024-dotcom/student-performance-ml-app"><img src="https://img.shields.io/badge/%F0%9F%A5%8A_FIGHT_BOSS_%E2%86%92-18181B?style=for-the-badge&logo=github" /></a>
-
-</details>
-
-<details>
-<summary><b>⚔ BOSS #02 — STABLECOIN MONITORING SYSTEM</b></summary>
-<br>
-
-```text
-╔════════════════════════════════════════════════════════╗
-║ 🔗 ENCOUNTER: STABLECOIN MONITOR                     ║
-╠════════════════════════════════════════════════════════╣
-║ TYPE   : BLOCKCHAIN ANALYTICS                          ║
-║ THREAT : DISTRIBUTED TRANSACTIONS                      ║
-║                                                        ║
-║ ABILITIES                                              ║
-║ → Scalable Monitoring Workflows                        ║
-║ → Modular Validation Pipelines                         ║
-║ → Fault Tolerance                                      ║
-║                                                        ║
-║ LOADOUT                                                ║
-║ TypeScript • Blockchain APIs • Distributed Systems     ║
-╚════════════════════════════════════════════════════════╝
-```
-<a href="https://github.com/rishichaturvedi2024-dotcom/StableCoinMonitoringSystem"><img src="https://img.shields.io/badge/%F0%9F%A5%8A_FIGHT_BOSS_%E2%86%92-18181B?style=for-the-badge&logo=github" /></a>
-
-</details>
-
-<details>
-<summary><b>⚔ BOSS #03 — SOLAR PANEL EFFICIENCY OPTIMIZER</b></summary>
-<br>
-
-```text
-╔════════════════════════════════════════════════════════╗
-║ ☀️ ENCOUNTER: SOLAR ENERGY OPTIMIZER                   ║
-╠════════════════════════════════════════════════════════╣
-║ TYPE   : DATA ANALYTICS                                ║
-║ THREAT : STATISTICAL ANALYSIS                          ║
-║                                                        ║
-║ ABILITIES                                              ║
-║ → Data Cleaning & Preprocessing                        ║
-║ → Transformation Pipelines                             ║
-║ → Performance Dashboards                               ║
-║                                                        ║
-║ LOADOUT                                                ║
-║ Python • Pandas • NumPy • Matplotlib                   ║
-╚════════════════════════════════════════════════════════╝
-```
-<a href="https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer"><img src="https://img.shields.io/badge/%F0%9F%A5%8A_FIGHT_BOSS_%E2%86%92-18181B?style=for-the-badge&logo=github" /></a>
-
-</details>
-
-<details>
-<summary><b>⚔ BOSS #04 — STOCK MARKET PREDICTOR</b></summary>
-<br>
-
-```text
-╔════════════════════════════════════════════════════════╗
-║ 📊 ENCOUNTER: MARKET FORECASTER                      ║
-╠════════════════════════════════════════════════════════╣
-║ TYPE   : MACHINE LEARNING                              ║
-║ THREAT : TIME-SERIES ANALYSIS                          ║
-║                                                        ║
-║ LOADOUT                                                ║
-║ Python • Machine Learning                              ║
-╚════════════════════════════════════════════════════════╝
-```
-<a href="https://github.com/rishichaturvedi2024-dotcom/Stock_Market_Predictor"><img src="https://img.shields.io/badge/%F0%9F%A5%8A_FIGHT_BOSS_%E2%86%92-18181B?style=for-the-badge&logo=github" /></a>
-
-</details>
-
-<div align="center"><img src="assets/divider.svg" width="100%" /></div>
-
-<a name="stats"></a>
-### 💻 TERMINAL
-
-```bash
-╭────────────────────────────────────────────────╮
-│ rishi@github:~$                                │
-│                                                │
-│ $ whoami                                       │
-│ rishi@developer                                │
-│                                                │
-│ $ focus                                        │
-│ ML + AI + Full Stack                           │
-│                                                │
-│ $ status                                       │
-│ ONLINE ●                                       │
-│                                                │
-│ $ mission                                      │
-│ Build → Break → Learn → Ship                   │
-│                                                │
-│ $ █                                            │
-╰────────────────────────────────────────────────╯
-```
-
-### 📊 PLAYER ANALYTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rishichaturvedi2024-dotcom&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishichaturvedi2024-dotcom&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="49%" />
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rishichaturvedi2024-dotcom&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" width="60%" />
-
-<br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishichaturvedi2024-dotcom/rishichaturvedi2024-dotcom/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishichaturvedi2024-dotcom/rishichaturvedi2024-dotcom/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/rishichaturvedi2024-dotcom/rishichaturvedi2024-dotcom/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Rishi Chaturvedi" src="assets/banner-light.svg" width="100%">
 </picture>
 
-</div>
+I'm a Computer Science (IoT) student at VIT Vellore, class of 2028, CGPA 9.19. I build machine learning software and check it against simple baselines, including when the baseline wins.
 
-<br>
+**Looking for a software or machine learning internship for summer 2027.**
 
-<details>
-<summary><b>🔒 ACCESS SECRET TERMINAL</b></summary>
-<br>
+[Portfolio](https://rishichaturvedi2024-dotcom.github.io/portfolio/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/rishi-chaturvedi-11aa20316/) &nbsp;|&nbsp; [Email](mailto:rishichaturvedi2746@gmail.com)
 
-```text
-ACCESS GRANTED. You found the hidden room.
+## Projects
 
-> Build things.
-> Break things.
-> Learn why they broke.
-> Build them better.
+### [Customer support assistant that can't refund you](https://github.com/rishichaturvedi2024-dotcom/customer_support_system)
 
-END TRANSMISSION.
-```
+A support chat running on a local language model. The model can answer questions, but only a person can approve a refund, and only the database can say that one happened. A small classifier catches 116 of 120 requests on public test data, with 29 false alarms in 2,919 messages.
 
-</details>
+<a href="https://github.com/rishichaturvedi2024-dotcom/customer_support_system"><img alt="Support chat beside a refund slip marked as approved" src="assets/support.png" width="100%"></a>
 
-<br>
+`Python` `LangGraph` `Ollama` `FastAPI` `scikit-learn`
 
-<div align="center">
-<img src="assets/divider.svg" width="100%" />
+### [Solar fault monitor](https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer)
 
-<br><br>
+Tells a passing cloud from a faulty panel. It finds 74% of faults within 10 daylight hours, against 39% for the usual comparison with a clear sky. The weather is real NASA data; the panels and their faults are simulated.
 
-### ⚔ FINAL BOSS
-**THE NEXT LEVEL AWAITS**
+<a href="https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer"><img alt="Chart of expected and measured solar power with a fault highlighted" src="assets/solar.png" width="100%"></a>
 
-<br>
+`Python` `MQTT` `pvlib` `FastAPI`
 
-<a href="https://rishichaturvedi2024-dotcom.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90_ENTER_FULL_PORTFOLIO-1f6feb?style=for-the-badge&logoColor=white" height="50"/>
-</a>
-<br><br>
-<a href="https://github.com/rishichaturvedi2024-dotcom">
-  <img src="https://img.shields.io/badge/%F0%9F%92%BB_GITHUB-0d1117?style=flat-square&logo=github&logoColor=58a6ff" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/rishi-chaturvedi-11aa20316/">
-  <img src="https://img.shields.io/badge/%F0%9F%92%BC_LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=58a6ff" />
-</a>
-&nbsp;
-<a href="mailto:rishichaturvedi2746@gmail.com">
-  <img src="https://img.shields.io/badge/%F0%9F%93%A7_EMAIL-0d1117?style=flat-square&logo=gmail&logoColor=58a6ff" />
-</a>
+### [Operating room scheduler](https://github.com/rishichaturvedi2024-dotcom/llm-gnn-or-scheduler)
 
-<br><br>
+Plans a day of operations without booking any room or person twice. Over 150 simulated days it cuts overtime from 482 to 215 minutes a day against the best simple rule. It started as a graph neural network; tested fairly, that did not help, and the README shows why.
 
-```
-╔═════════════════════════════════════════════════════════════════════════════╗
-║   [ #START ]    [ #PLAYER ]    [ #SKILLS ]    [ #QUESTS ]    [ #BOSSES ]    ║
-╚═════════════════════════════════════════════════════════════════════════════╝
-```
-<a href="#start"><code>[START]</code></a> &nbsp;|&nbsp; 
-<a href="#player"><code>[PLAYER]</code></a> &nbsp;|&nbsp; 
-<a href="#skills"><code>[SKILLS]</code></a> &nbsp;|&nbsp; 
-<a href="#quests"><code>[QUESTS]</code></a> &nbsp;|&nbsp; 
-<a href="#bosses"><code>[BOSSES]</code></a> 
+<a href="https://github.com/rishichaturvedi2024-dotcom/llm-gnn-or-scheduler"><img alt="A day's operations laid out by room and time" src="assets/scheduler.png" width="100%"></a>
 
-</div>
+`Python` `OR-Tools` `scikit-learn` `FastAPI`
+
+## Also
+
+- **Experience:** Advertising Strategy and Analytics Intern at Adfactors Advertising, New Delhi, June 2026. Campaign data, audience segments and dashboards.
+- **Certification:** [IBM Agentic AI](https://courses.ibmcep.cognitiveclass.ai/certificates/4d2a09e64cdf495885203603c81aa27f)
+- **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL
+- **Studying now:** data structures and algorithms, machine learning
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishichaturvedi2024-dotcom/rishichaturvedi2024-dotcom/output/github-contribution-grid-snake-dark.svg">
+  <img alt="A snake eating the squares of my contribution graph" src="https://raw.githubusercontent.com/rishichaturvedi2024-dotcom/rishichaturvedi2024-dotcom/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
