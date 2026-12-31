@@ -1,46 +1,40 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Rishi Chaturvedi" src="assets/banner-light.svg" width="100%">
-</picture>
+<img alt="Circuit board with Rishi Chaturvedi on the main chip, wired to three projects and one empty slot for a summer 2027 internship" src="assets/board.svg" width="100%">
 
-I'm a Computer Science (IoT) student at VIT Vellore, class of 2028, CGPA 9.19. I build machine learning software and check it against simple baselines, including when the baseline wins.
+I study Computer Science (IoT) at VIT Vellore. I build AI and IoT software, and I test each project against a simpler method to see if it was worth building.
 
-**Looking for a software or machine learning internship for summer 2027.**
+**I'm looking for a software or AI internship in India for summer 2027.**
 
-[Portfolio](https://rishichaturvedi2024-dotcom.github.io/portfolio/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/rishi-chaturvedi-11aa20316/) &nbsp;|&nbsp; [Email](mailto:rishichaturvedi2746@gmail.com)
+[Portfolio](https://rishichaturvedi2024-dotcom.github.io/portfolio/) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/rishi-chaturvedi-11aa20316/) &nbsp;/&nbsp; [Email](mailto:rishichaturvedi2746@gmail.com)
 
 ## Projects
 
-### [Customer support assistant that can't refund you](https://github.com/rishichaturvedi2024-dotcom/customer_support_system)
+<a href="https://github.com/rishichaturvedi2024-dotcom/customer_support_system"><img alt="Support assistant. The AI answers questions, only a person can refund you." src="assets/support.svg" width="100%"></a>
 
-A support chat running on a local language model. The model can answer questions, but only a person can approve a refund, and only the database can say that one happened. A small classifier catches 116 of 120 requests on public test data, with 29 false alarms in 2,919 messages.
+The model runs on your own computer and has no access to the database. A small classifier spots 116 of 120 requests for a refund, a cancellation or an account closure in public test data, with 29 false alarms in 2,919 other messages.
 
-<a href="https://github.com/rishichaturvedi2024-dotcom/customer_support_system"><img alt="Support chat beside a refund slip marked as approved" src="assets/support.png" width="100%"></a>
+Python, LangGraph, Ollama, FastAPI. [See the code](https://github.com/rishichaturvedi2024-dotcom/customer_support_system)
 
-`Python` `LangGraph` `Ollama` `FastAPI` `scikit-learn`
+<br>
 
-### [Solar fault monitor](https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer)
+<a href="https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer"><img alt="Solar fault monitor. Tells a passing cloud from a broken panel." src="assets/solar.svg" width="100%"></a>
 
-Tells a passing cloud from a faulty panel. It finds 74% of faults within 10 daylight hours, against 39% for the usual comparison with a clear sky. The weather is real NASA data; the panels and their faults are simulated.
+Finds 74% of faults within 10 daylight hours. Comparing with a clear sky, the usual way, finds 39%. The weather is real NASA data; the panels and faults are simulated.
 
-<a href="https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer"><img alt="Chart of expected and measured solar power with a fault highlighted" src="assets/solar.png" width="100%"></a>
+Python, MQTT, pvlib, FastAPI. [See the code](https://github.com/rishichaturvedi2024-dotcom/Solar-Panel-Efficiency-Optimizer)
 
-`Python` `MQTT` `pvlib` `FastAPI`
+<br>
 
-### [Operating room scheduler](https://github.com/rishichaturvedi2024-dotcom/llm-gnn-or-scheduler)
+<a href="https://github.com/rishichaturvedi2024-dotcom/llm-gnn-or-scheduler"><img alt="Operating room scheduler. Cuts overtime from 482 to 215 minutes a day." src="assets/scheduler.svg" width="100%"></a>
 
-Plans a day of operations without booking any room or person twice. Over 150 simulated days it cuts overtime from 482 to 215 minutes a day against the best simple rule. It started as a graph neural network; tested fairly, that did not help, and the README shows why.
+Tested on 150 simulated hospital days against the best simple rule. I first built it around a graph neural network, found that it added nothing, and wrote up why.
 
-<a href="https://github.com/rishichaturvedi2024-dotcom/llm-gnn-or-scheduler"><img alt="A day's operations laid out by room and time" src="assets/scheduler.png" width="100%"></a>
-
-`Python` `OR-Tools` `scikit-learn` `FastAPI`
+Python, OR-Tools, scikit-learn, FastAPI. [See the code](https://github.com/rishichaturvedi2024-dotcom/llm-gnn-or-scheduler)
 
 ## Also
 
-- **Experience:** Advertising Strategy and Analytics Intern at Adfactors Advertising, New Delhi, June 2026. Campaign data, audience segments and dashboards.
-- **Certification:** [IBM Agentic AI](https://courses.ibmcep.cognitiveclass.ai/certificates/4d2a09e64cdf495885203603c81aa27f)
-- **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL
-- **Studying now:** data structures and algorithms, machine learning
+Advertising Strategy and Analytics Intern at Adfactors Advertising, New Delhi, June 2026.<br>
+[IBM Agentic AI](https://courses.ibmcep.cognitiveclass.ai/certificates/4d2a09e64cdf495885203603c81aa27f) certificate.<br>
+CGPA 9.19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishichaturvedi2024-dotcom/rishichaturvedi2024-dotcom/output/github-contribution-grid-snake-dark.svg">
